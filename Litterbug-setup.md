@@ -1,13 +1,13 @@
 Welcome to the Litterbug-Android wiki!
+
 Litterbug-android is an android version of Litterbug which is composed of :
-*  [LitterBug-Algorithm](https://github.com/LitterBugCam/LitterBug-Algorithm)
-Is a C++ the algorithm for detecting litter in public places(running for now on PC and Raspberry PI3). To have it running, just follow the Readme.
+To have it running, you need an android of things OS running on your device (RPI3 our case ).
+push it to your device using android of things console. 
 
-* [Litterbug-Client](https://github.com/LitterBugCam/Litterbug-Client):
-A python script responsible for communication between the Litterbug-client and the [Litterbug-Server](https://github.com/LitterBugCam/Litterbug-Server), using AWS S3, RDS services.
+All you need is a device running and android of things OS, a webcam attached, and an AWS account(ACCESSKEY, SECRETKEY) to have access to AWS S3 and RDS services.
 
-Litterbug-Client run as a service and in the same directory as LitterBug-Algorithm executable.
-* For an easy quick running of Litterbug use the  [Litterbug-docker](https://github.com/LitterBugCam/Litterbug-docker) repo, and run it using docker. Or just compile Litterbug-Algorithm, then run the Litterbug-client script as :
+Coming updates:
+- You will able to push your app from Litterbug-server.
 
 
-`python AWSIOT_Client.py`
+Please feels free to contribute !
