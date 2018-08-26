@@ -8,4 +8,6 @@ A python script responsible for communication between the Litterbug-client and t
 
 Litterbug-Client run as a service and in the same directory as LitterBug-Algorithm executable.
 * For an easy quick running of Litterbug use the  [Litterbug-docker](https://github.com/LitterBugCam/Litterbug-docker) repo, and run it using docker. Or just compile Litterbug-Algorithm, then run the Litterbug-client script as :
+
+
 `python AWSIOT_Client.py`
